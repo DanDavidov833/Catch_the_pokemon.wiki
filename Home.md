@@ -1,6 +1,6 @@
 Welcome to the Catch_the_pokemon wiki!
 
-https://bulbapedia.bulbagarden.net/wiki/File:Ash_catches_a_Pok%C3%A9mon_JN.png
+![](https://bulbapedia.bulbagarden.net/wiki/File:Ash_catches_a_Pok%C3%A9mon_JN.png)
 
 **What is Catch the Pokémon?**
 
