@@ -31,8 +31,12 @@ The queue pulls the Pokémon with the highest value and positions the agent next
 
 # Where to move next?
 
-I have created again a priority queue and inserted the Pokémon's in it. Each agent is number from 0-n-1 where n is the amount of agents.
-I have sent agent 0 to the Pokémon with the maximum value divided by weight,  agent 1 to the second maximum and so forth..
+There are 2 strategies currently according to the game state:
+1. if there is only 1 agent active at the moment, simply find the edge with the 
+highest value.
+2. if we have multiple agent, we use divide and conquer! the graph is split into sub graphs according to the number of agents.
+each agent is given a sub graph to govern. if the sub graph has small value , use (1) only track the edge based on the agent number so
+the 2nd agent tracks the 2nd edge with the highest value, the 3rd agent tracks the 3rd edge with the highest value and so forth.
 
 # Keeping Scores
 
